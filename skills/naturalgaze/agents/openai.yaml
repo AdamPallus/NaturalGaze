@@ -1,0 +1,4 @@
+interface:
+  display_name: "NaturalGaze"
+  short_description: "Fix drifting eyes and animate 3D gaze in Blender or Python"
+  default_prompt: "Use $naturalgaze to keep a character looking at a moving target during a head turn."

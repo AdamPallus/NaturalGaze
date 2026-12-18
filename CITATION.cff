@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite NaturalGaze by Adam Pallus if you use it in your work."
+title: "NaturalGaze"
+type: software
+authors:
+  - family-names: Pallus
+    given-names: Adam
+version: "0.3.0"
+license: MIT
+repository-code: "https://github.com/AdamPallus/NaturalGaze"
+url: "https://github.com/AdamPallus/NaturalGaze"
+keywords:
+  - animation
+  - gaze stabilization
+  - saccades
+  - head-free pursuit
+  - vergence
+  - strabismus
+  - Blender

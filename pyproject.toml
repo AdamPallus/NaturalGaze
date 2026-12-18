@@ -1,0 +1,27 @@
+[build-system]
+requires = ["uv_build>=0.9.0,<0.10"]
+build-backend = "uv_build"
+
+[project]
+name = "naturalgaze"
+version = "0.3.0"
+description = "3D eye and head animation for Python and Blender with gaze stabilization, saccades, head-free pursuit, vergence and strabismus."
+authors = [{name = "Adam Pallus"}]
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["animation", "gaze", "saccades", "eye-animation", "blender", "vergence", "strabismus", "smooth-pursuit", "gaze-stabilization", "character-animation"]
+
+[project.urls]
+Homepage = "https://github.com/AdamPallus/NaturalGaze"
+Documentation = "https://github.com/AdamPallus/NaturalGaze/tree/main/docs"
+Issues = "https://github.com/AdamPallus/NaturalGaze/issues"
+
+[project.scripts]
+naturalgaze = "naturalgaze.cli:main"
+
+[tool.uv.build-backend]
+source-include = ["AGENTS.md", "CITATION.cff", "llms.txt", "skills/**", "docs/**", "demo/**", "examples/**", "tests/**"]
+source-exclude = ["**/__pycache__/**", "**/*.pyc"]

@@ -1,0 +1,16 @@
+# NaturalGaze
+
+> Python 3.10+ solver by Adam Pallus for 3D eye and head animation. The core has no dependencies. MIT license.
+
+## Integration
+- [Agent guide](https://github.com/AdamPallus/NaturalGaze/blob/main/AGENTS.md) — Pick an integration and verify sightlines.
+- [Agent skill](https://github.com/AdamPallus/NaturalGaze/blob/main/skills/naturalgaze/SKILL.md) — Fix drifting eyes and aim a character at a target.
+- [Directing](https://github.com/AdamPallus/NaturalGaze/blob/main/docs/directing.md) — Named cues, head contribution and recentering.
+- [Blender](https://github.com/AdamPallus/NaturalGaze/blob/main/docs/blender.md) — Capture world transforms, bind and bake.
+- [JSON CLI](https://github.com/AdamPallus/NaturalGaze/blob/main/docs/cli.md) — Shot inputs and pose outputs for other hosts.
+- [Moving target example](https://github.com/AdamPallus/NaturalGaze/blob/main/examples/bee.py) — One follow cue with stops and changes in depth.
+
+## Models
+- [Gaze control](https://github.com/AdamPallus/NaturalGaze/blob/main/docs/models.md) — VOR-like stabilization, gaze shifts, saccades and strabismus.
+- [Head-free pursuit](https://github.com/AdamPallus/NaturalGaze/blob/main/docs/pursuit.md) — Smooth tracking and catch-up saccades.
+- [Vergence](https://github.com/AdamPallus/NaturalGaze/blob/main/docs/vergence.md) — Depth changes and disjunctive saccades.

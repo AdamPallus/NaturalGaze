@@ -1,0 +1,20 @@
+{
+  "duration": 5,
+  "fps": 60,
+  "neck": [0, 0.066, 0.044],
+  "targets": {
+    "page.first": [0.084, 0.41, -0.243],
+    "page.next": [0.035, 0.41, -0.243],
+    "listener.eyes": [
+      {"time": 1.15, "point": [0, 0.74, 0]},
+      {"time": 1.85, "point": [0, 0.74, 0]},
+      {"time": 2.65, "point": [0.33, 0.8, 0.04]}
+    ]
+  },
+  "cues": [
+    {"time": 0, "look": "page.first"},
+    {"time": 0.52, "look": "page.next"},
+    {"time": 1.15, "look": "listener.eyes"},
+    {"time": 3.6, "look": "page.next"}
+  ]
+}
